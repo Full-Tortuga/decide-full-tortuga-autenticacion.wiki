@@ -25,7 +25,7 @@
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | ------------- | ------------- |
 | Laurentiu Bogdan, George  | 25 | 25 | 428 | 2 | 5 | Se ha implementado la persistencia del token del usuario logeado para la votación de usuarios. Configuración de pipeline de pruebas automáticas en GitHub Actions. Contenerización de la aplicación en Docker para su despliegue. Implementación de despliegue continuo en heroku al hacer cambios en el código. |
 | González Moncalvillo, Pablo  | 75 | 41| 704 | 6 | 4 | Se ha implementado la funcionalidad de registro mediante usuario y contraseña. Creación de formularios para permitir a los usuarios loguearse y registrarse. Configuración de pipeline de pruebas automaticas.  Tests de backend para nueva funcionalidad y de selenium e2e para las nuevas vistas. |
-| Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Descripción breve |
+| Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
 | Sampedro Bernal, Marta  | HH | XX | YY | ZZ | II | Descripción breve |
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
 | Villadiego García, Carlos Jesús  | HH | XX | YY | ZZ | II | Descripción breve |
@@ -114,6 +114,8 @@ Una vez mergeado el código se ejecutará el Action de despliegue, que desplegar
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 *Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.*
+
+
 
 ### Ejercicio de propuesta de cambio
 *Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.*
