@@ -14,34 +14,47 @@
 | Villadiego García, Carlos Jesús  | [1-10]  |
 
 ## Enlaces de interés:
-* Repositorio de código en GitHub:
+* Repositorio de código en GitHub: https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion.git
 * Sistema desplegado en Heroku:
 * Cualquier otro enlace de interés:
 
 # Resumen del total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRV
+* Total de reuniones: 8
+* Total de reuniones presenciales: 3
+* Total de reuniones virtuales: 7
+* Total de tiempo empleado en reuniones presenciales: 2.5 horas
+* Total de tiempo empleado en reuniones virtuales: 8.5 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 *(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)*
+
 ### ACTA 2021-01
-* Asistentes: A, B, C
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego 
 * Acuerdos tomados:
-   - Acuerdo 2021-01-01: redacción del acuerdo
-   - Acuerdo 2021-01-02: redacción del acuerdo
-   - Acuerdo 2021-01-NN: redacción del acuerdo
+   - Acuerdo 2021-01-01: Se acordó el tipo de proyecto que iba a realizar el equipo, full.
+
 ### ACTA 2021-02
-* Asistentes: A, B, C
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego
 * Acuerdos tomados:
-   - Acuerdo 2021-01-01: redacción del acuerdo
-   - Acuerdo 2021-01-02: redacción del acuerdo
-   - Acuerdo 2021-01-NN: redacción del acuerdo
+   - Acuerdo 2021-02-01: Se llevó a cabo la redacción del acta fundacional, con todos los conflictos que podían darse y las acciones a realizar en caso de que aparecieran estos conflictos. Esta fue firmada por todos los miembros del equipo.
+   - Acuerdo 2021-02-02: El repositorio de código va a estar alojado en GitHub. También habrá un repositorio central en el que se integrarán los cambios con otros equipos.
+   - Acuerdo 2021-02-03: Se tendrá una estrategia de ramas en la que, por cada funcionalidad, prueba o bug se creará una nueva rama. Cuando la funcionalidad esté completada, las pruebas realizadas o el bug arreglado, se abrirá una pull request en master para mergear dichos cambios. Esta pull request tendrá que ser revisada por otro miembro del equipo.
+   - Acuerdo 2021-02-04: Se tendrá un tablero en el repositorio para llevar un seguimiento del estado de las tareas (To Do, In progress, In Review, Done y Closed). Se abrirá una issue por cada bug encontrado en la rama principal (master).
+
+### ACTA 2021-03
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego 
+* Acuerdos tomados:
+   - Acuerdo 2021-03-01: Se acordaron los incrementos a introducir en el proyecto. Estos incrementos son: Registro de usuario y login mediante usuario/contraseña, login mediante LDAP, login mediante redes sociales, login mediante certificado digital. Se podrán añadir o modificar estos incrementos, incluso podrán ser eliminados del proyecto dependiendo de las exigencias de este.
+
+### ACTA 2021-04
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego 
+* Acuerdos tomados:
+   - Acuerdo 2021-04-01: Para la integración continua se usará GitHub Actions.
+   - Acuerdo 2021-04-02: Para la gestión de incidencias se usará las Issues de GitHub.
+   - Acuerdo 2021-04-03: Para la gestión del código fuente se usará Codacy.
+   - Acuerdo 2021-04-04: Para el despliegue se usará tanto Heroku como Docker.
+
 ### ACTA 2022-01
-* Asistentes: A, B, C
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Carlos Jesús Villadiego
 * Acuerdos tomados:
-   - Acuerdo 2021-01-01: redacción del acuerdo
-   - Acuerdo 2021-01-02: redacción del acuerdo
-   - Acuerdo 2021-01-NN: redacción del acuerdo
+   - Acuerdo 2021-01-01: Se repartieron las tareas de documentación entre los integrantes del equipo.
