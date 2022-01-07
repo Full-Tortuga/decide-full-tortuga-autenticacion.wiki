@@ -21,9 +21,9 @@
 # Resumen del total de reuniones empleadas en el equipo
 * Total de reuniones: 8
 * Total de reuniones presenciales: 3
-* Total de reuniones virtuales: 7
+* Total de reuniones virtuales: 8
 * Total de tiempo empleado en reuniones presenciales: 2.5 horas
-* Total de tiempo empleado en reuniones virtuales: 8.5 horas
+* Total de tiempo empleado en reuniones virtuales: 7.5 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 *(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)*
@@ -44,7 +44,7 @@
 ### ACTA 2021-03
 * Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego 
 * Acuerdos tomados:
-   - Acuerdo 2021-03-01: Se acordaron los incrementos a introducir en el proyecto. Estos incrementos son: Registro de usuario y login mediante usuario/contraseña, login mediante LDAP, login mediante redes sociales, login mediante certificado digital. Se podrán añadir o modificar estos incrementos, incluso podrán ser eliminados del proyecto dependiendo de las exigencias de este.
+   - Acuerdo 2021-03-01: Se acordaron los incrementos a introducir en el proyecto. Estos incrementos son: Registro de usuario y login mediante usuario/contraseña, API Rest de usuarios, login mediante LDAP, login mediante redes sociales, login mediante certificado digital. Se podrán añadir o modificar estos incrementos, incluso podrán ser eliminados del proyecto dependiendo de las exigencias de este.
 
 ### ACTA 2021-04
 * Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego 
@@ -57,4 +57,9 @@
 ### ACTA 2022-01
 * Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Carlos Jesús Villadiego
 * Acuerdos tomados:
-   - Acuerdo 2021-01-01: Se repartieron las tareas de documentación entre los integrantes del equipo.
+   - Acuerdo 2022-01-01: Integración con el equipo decide-full-tortuga-1. Nuestro equipo ha proporcionado una API Rest para el acceso a los usuarios y el equipo decide-full-tortuga-1 ha proporcionado una página de administración de los usuarios.
+
+### ACTA 2022-02
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Carlos Jesús Villadiego
+* Acuerdos tomados:
+   - Acuerdo 2022-02-01: Se ha llevado a cabo la asignación de tareas para realizar la documentación correspondiente al proyecto.
