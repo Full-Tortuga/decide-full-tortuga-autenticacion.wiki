@@ -46,10 +46,12 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Resumen ejecutivo
 
 En este módulo decide-full-tortuga-authentication, a partir de ahora decide-auth, se ha realizado el desarrollo de varias funcionalidades que a continuación se describirán brevemente.
+
 - Formularios: frontend y backend para soportar la autenticación y registro de usuarios.
 - API Users: una API Rest para tratar con los recursos de los usuarios
 - Landing page: una vista sobre información de las nuevas funcionalidades
 - Servicio LDAP: permite registrar usuarios y autenticarse mediante LDAP.
+
 Asimismo, se ha implementado una integración y despliegue continuos, CI/CD, para nuestro modulo en el que se ejecutan los tests, se instalan los requisitos, se realiza una cobertura de código, se realizan migraciones de Django y se despliega en Heroku. 
 Básicamente, la idea de los incrementos era otorgar nuevas formas de autenticación y creación de usuarios de forma visual para facilitar a las personas que utilicen Decide la creación de sus propios usuarios sin tener que necesitar permisos de Superusers de Django.
 Para realizar un seguimiento y organización del proyecto se ha utilizado la interfaz para la herramienta de control de versiones GitHub de forma en la que se han ido integrando todos los cambios e incrementos realizados por todos los miembros, asignando cada uno de estos cambios en tareas creadas en un tablero de proyecto. Este tablero se ha ido actualizando conforme avanzaba el tiempo y se realizaban cambios o incrementos y las tareas definidas en él debían tener declaradas etiquetas, descripción, asignación, proyecto, y, si procede, el pull request asociado.
