@@ -113,9 +113,122 @@ Cuando se hayan resuelto los conflictos y la pull request esté aprobada se pasa
 Una vez mergeado el código se ejecutará el Action de despliegue, que desplegará el código actualizado a producción.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-*Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.*
+Para llevar a cabo este proyecto se ha utilizado, en general, el mismo entorno de desarrollo por todos los miembros del equipo salvo con algunas diferencias. En primer lugar se ha usado un Sistema Operativo Linux, ya sea Ubuntu en la versión 20.04 LTS o Fedora en la versión workstation 35, instalado bien en un disco duro externo o bien en una partición del disco de la máquina. Por otro lado, se ha utilizado VS Code (como se ha mencionado anteriormente) en su versión 1.60 o superior para implementar software. En cuanto al despliegue es importante tener instalado una distro de Linux y cumplir una serie de requisitos para que funcione el sistema al completo.
+
+> Los pasos a seguir para poder instalar el sistema son:
+1. En primer lugar se deberán instalar las dependencias necesarias para ejecutar el proyecto sin problemas. Esto se hará con el comando:
+
+`sudo apt-get install build-essential python3-dev python2.7-dev libldap2-dev libsasl2-dev tox lcov valgrind chromium-browser chromium-chromedriver`
+
+Además, se deberá tener instalado y activo un entorno virtual python.
+
+`python3 -m venv nombreDirectirio`
+
+`source python3EnvDec/bin/activate`
+
+Instalaremos el paquete integrado para Python wheel para que las distintas herramientas que se utilizan sean interoperables:
+
+`pip install wheel`
+
+Para desactivar este entorno virtual: `deactivate`
+
+2. Cabe destacar que se ha usado la base de datos MongoDB en el proyecto. Por lo tanto, será necesaria la instalación de esta base de datos siguiendo las instrucciones de la [documentación oficial](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) para el SO Ubuntu.
+
+3. Clonar el repositorio remoto en nuestra máquina local con
+
+`git clone https://github.com/Full-Tortuga/decide-full-tortuga.git`
+
+Hay que modificar los ficheros de configuración local_settings.py y settings.py para el correcto funcionamiento del proyecto. Hay un ejemplo de local_settings.py llamado local_settings.example.py.
+
+4. Una vez hecho esto, y corriendo la base de datos, es necesario instalar las dependencias del proyecto que están en el fichero requirements.txt.
+
+`pip install -r requirements.txt`
+
+5. Para configurar e iniciar el cliente LDAP debemos seguir los siguientes pasos:
+* Iniciar el servidor LDAP desde docker:
+`docker run  -p 389:389 \
+            -d carvilgar1us/decideldap`
+* Para verificar que el contenedor está corriendo correctamente el servicio sldap:
+
+`ldapsearch -x -b "dc=decide, dc=org" -H ldap://:389`
+
+* El siguiente paso es añadir objetos a la organización:
+
+`sudo su -`
+
+`vim basedn.ldif`
+
+* Copiar lo siguiente en el fichero que se ha creado anteriormente:
+
+`dn: ou=people,dc=decide,dc=org
+objectClass: organizationalUnit
+ou: people
+
+dn: ou=groups,dc=decide,dc=org
+objectClass: organizationalUnit
+ou: groups`
+
+* Ejecutar el siguiente comando:
+
+`ldapadd -x -D cn=admin,dc=decide,dc=org -W -f basedn.ldif`
+
+* Se debe obtener la siguiente respuesta:
+
+`adding new entry "ou=people,dc=decide,dc=org"`
+`adding new entry "ou=groups,dc=decide,dc=org"`
+
+* Para añadir usuarios genere una contraseña mediante el comando y cópiela en el portapapeles, la necesitará para el siguiente paso:
+
+`slappasswd`
+
+* y cree un fichero con la siguiente información y recuerde copiar la contraseña que generó en el paso anterior en userPassword:
+
+`vim ldapusers.ldif`
+
+* Información a copiar en el fichero creado:
+
+`dn: uid=foobar,ou=people,dc=decide,dc=org
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: foo
+sn: bar
+mail: foobar@gmail.com
+userPassword: {SSHA}Zn4/E5f+Ork7WZF/alrpMuHHGufC3x0k
+loginShell: /bin/bash
+uidNumber: 2000
+gidNumber: 2000
+homeDirectory: /home/foobar
 
 
+dn: cn=foobar,ou=groups,dc=decide,dc=org
+objectClass: posixGroup
+cn: foobar
+gidNumber: 2000
+memberUid: foobar`
+
+* Ejecutar la siguiente instrucción:
+
+`ldapadd -x -D cn=admin,dc=decide,dc=org -W -f ldapusers.ldif`
+
+* Si se obtiene la siguiente salida, se han realizado correctamente todos los pasos:
+
+`adding new entry "uid=foobar,ou=people,dc=decide,dc=org"`
+`adding new entry "cn=foobar,ou=groups,dc=decide,dc=org"`
+
+> Para poder desplegar el sistema en local (opción utilizada durante el desarrollo), tenemos que seguir todos los pasos anteriores y, además, los siguientes pasos:
+
+1. Con la base de datos, el entorno virtual y el servicio sldap iniciados, realizamos las siguientes instrucciones:
+
+`python ./manage.py makemigrations`
+
+`python ./mange.py migrate`
+
+`python ./manage.py runserver`
+
+2. Accedemos a la URL que hemos configurado en local_setting y settings y podremos acceder al sistema.
+
+> También podemos desplegar el sistema mediante una imagen Docker. (Completar)
 
 ### Ejercicio de propuesta de cambio
 *Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.*
