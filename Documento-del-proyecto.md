@@ -49,8 +49,55 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ### Descripción del sistema (1500 palabras aproximadamente)
 *Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.*
 
-### Visión global del proceso de desarrollo (1500 palabras aproximadamente)
-*Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.*
+### Visión global del proceso de desarrollo
+En esta sección se va a detallar el proceso de desarrollo seguido y las herramientas que se han utilizado a lo largo de dicho proceso. Se va a dar una introducción a la motivación de la elección del módulo de autenticación, luego se va a detallar las herramientas utilizadas, cuáles son sus ventajas en comparación con otras herramientas. Una vez cubierto esos temas se va a tratar el propio proceso de desarrollo, desde la concepción del cambio en el proyecto hasta su puesta en producción, finalmente se va a poner un ejemplo de un cambio concreto que se podría realizar en este módulo.
+
+#### Elección del módulo a desarrollar
+El proyecto decide está dividido en múltiples módulos, esto es importante a tener en cuenta ya que va a influenciar de manera significativa el proceso de desarrollo y la elección de las herramientas a utilizar para cada equipo. 
+Nuestro equipo ha elegido el módulo de autenticación, este módulo es el encargado de proveer una interfaz a los demás módulos para gestionar la autenticación y autorización de usuarios. 
+
+Es de vital importancia la definición de un correcto proceso de desarrollo, ya que este módulo es clave en el sistema, un incremento mal gestionado podría abrir las puertas a vulnerabilidades que afectarían gravemente el sistema de votación y sus resultados, por ejemplo robando la identidad de otros usuarios y modificando sus votos, o aún más grave, acceder como super usuario y cambiar el resultado de los votos.
+
+#### Herramientas utilizadas en el desarrollo
+La elección de las herramientas adecuadas es de gran importancia, ya que estas son el núcleo del proceso de desarrollo, el uso de unas u otras herramientas va a determinar qué protocolos se van a seguir para la gestión de cambios, así como para la gestión de incidencias y la gestión de código fuente.
+
+Para el propio desarrollo de código se ha utilizado la última versión de Visual Studio Code IDE (VS Code). La motivación para el uso de esta herramienta es bastante clara, VS Code es uno de los entornos de desarrollo integrado más utilizado en la actualidad, y no nos sorprende, proporciona facilidades para el desarrollo de código de manera íntegra para todo tipo de lenguajes de programación.
+
+En nuestro caso el proyecto decide consta principalmente de código Python3, pero no se limita a ello, hay ficheros de configuración y ficheros .env de entorno. Para la parte del frontend hay ficheros html y javascript, nosotros hemos usado además Node, que se explicará más adelante, y librerias de frontend como React junto a JSX que añade el lenguaje de marcado integrado en el código. Se ha utilizado además TypeScript para el desarrollo de código para las vistas, ya que es un superconjunto de JavaScript y proporciona mecanismos de seguridad como los tipos de las variables, para asegurarse de no cometer fallos humanos como equivocarse en el tipado de código.
+Para el despliegue de la aplicación se han escrito ficheros en Dockerfile y en docker-compose.yml
+
+Como puede ver hay una gran mezcla de lenguajes por lo que tener múltiples entornos de desarrollo no sería lo más óptimo, además, otros entornos de desarrollo que proporcionan soporte para múltiples lenguajes no funcionan igual de bien o se quedan cortos en funcionalidad en comparación con VS Code.
+
+VS Code proporciona una funcionalidad de autocompletado para cualquier extensión de fichero de manera instantánea, además mediante la instalación de extensiones gratuitas desde el market place podemos dotarnos de funcionalidades desarrolladas por la comunidad. VS Code viene con múltiples terminales integradas, lo que facilita la ejecución de comandos de manera paralela de manera sencilla.
+Por último y más importante, es gratuito.
+
+La tecnología utilizada para la gestión de código fuente es Git.
+Git se ha convertido en el estándar mundial para el control de versiones. ¿Qué es exactamente?
+
+Git es un sistema de control de versiones distribuido. Esto significa que un clon local del proyecto es un repositorio de control de versiones completo. Estos repositorios locales plenamente funcionales permiten trabajar sin conexión o de forma remota fácilmente. Los desarrolladores confirman su trabajo localmente y, a continuación, sincronizan su copia del repositorio con la copia en el servidor. Este paradigma es distinto del control de versiones centralizado, donde los clientes deben sincronizar el código con un servidor antes de crear nuevas versiones.
+
+Para la gestión de incidencias y como repositorio central se ha utilizado la plataforma de GitHub.
+Github es un portal para gestionar las aplicaciones que utilizan el sistema Git. Además de permitirte mirar el código y descargarte las diferentes versiones de una aplicación, la plataforma también hace las veces de red social conectando desarrolladores con usuarios para que estos puedan colaborar mejorando la aplicación.
+
+También tiene un sistema de seguimiento de problemas, para que otras personas puedan hacer mejoras, sugerencias y optimizaciones en los proyectos. Ofrece también una herramienta de revisión de código, de forma que no sólo se pueda mirar el código fuente de una herramienta, sino que también se pueden dejar anotaciones para que su creador o tú mismo después si es tu proyecto las podáis revisar. Se pueden crear discusiones también alrededor de estas anotaciones para mejorar y optimizar el código.
+
+#### Ciclo de vida del desarrollo
+El ciclo de desarrollo comienza con la concepción de una idea de cambio por ejemplo la implementación de autenticación mediante redes sociales, para concretar la idea y obtener una descripción del cambio que se pretende desarrollar más detallada se va a crear una issue en el tablero del proyecto de GitHub y se va a colocar en el estado To Do, este es el estado en el que las tareas están hasta que un desarrollador decide empezar su desarrollo.
+
+Una vez que se quiera empezar el desarrollo de una tarea se va a pasar al estado de In Progress, luego dependiendo de qué tipo sea la issue se va a crear una rama en Git llamada feature/*, fix/*, test/*, release/*... En este caso vamos a crear la rama feature/autenticacion-redes-sociales
+
+Se debe usar Git para clonar el repositorio localmente y configurarlo en tu entorno local, esto es algo que se hace una sola vez para configurar el proyecto, una vez que se tenga configurado solo hará falta hacer pull de las ramas en las que se desee trabajar y checkout.
+
+Ahora usando VS Code abriremos la carpeta del proyecto local y trabajaremos en la tarea a desarrollar, se irán haciendo commits y push de los cambios para que quede registrado cómo ha ido evolucionando el sistema.
+
+Una vez terminado el desarrollo de la tarea se pasará en el tablero de GitHub a In Review y se creará una Pull Request desde la rama correspondiente hacia master, se enlazará dicha pull request a la tarea y añadiremos reviewers para que puedan comprobar el código que hemos hecho.
+Cuando se crea el Pull Request se ejecutarán Actions de manera automática para ejecutar funciones de testeo entre otras cosas para asegurar la calidad del código.
+
+Los reviewers podrán añadir comentarios, hacer peticiones de cambio o aprobar la pull request. En el caso de que se soliciten cambios habrá que modificar lo que se solicite y volver a hacer commit y push a la rama del pull request.
+Una vez aprobada la pull request se procederá a hacer merge, pueden suceder dos cosas, que se pueda hacer merge directamente o que haya conflictos. En el caso de haber conflictos se deben resolver localmente haciendo merge de la otra rama a la actual y haciendo push de los ficheros que se han mergeado. 
+
+Cuando se hayan resuelto los conflictos y la pull request esté aprobada se pasará la tarea a Done en el tablero y se hará merge de la pull request.
+Una vez mergeado el código se ejecutará el Action de despliegue, que desplegará el código actualizado a producción.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 *Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.*
