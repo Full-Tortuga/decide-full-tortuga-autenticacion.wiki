@@ -6,7 +6,7 @@
 ## Miembros del equipo con el esfuerzo realizado en el proyecto
 | **Miembro**  | **Implicación** |
 | ------------- | :-------------: |
-| Laurentiu Bogdan, George  | [1-10]  |
+| Laurentiu Bogdan, George  | 10 |
 | González Moncalvillo, Pablo  | [1-10]  |
 | Romero Pozo, José Carlos  | [1-10]  |
 | Sampedro Bernal, Marta  | [1-10]  |
@@ -14,8 +14,8 @@
 | Villadiego García, Carlos Jesús  | [1-10]  |
 
 ## Enlaces de interés:
-* Repositorio de código en GitHub:
-* Sistema desplegado en Heroku:
+* Repositorio de código en GitHub:https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion
+* Sistema desplegado en Heroku: https://full-tortuga-3.herokuapp.com/
 * Cualquier otro enlace de interés:
 
 # Apartados del documento
@@ -23,7 +23,7 @@
 *(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)*
 | **Miembro del equipo**  | **Horas** | **Commits**  | **LoC** | **Test**  | **Issues** | **Incremento** |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | ------------- | ------------- |
-| Laurentiu Bogdan, George  | HH | XX | YY | ZZ | II | Descripción breve |
+| Laurentiu Bogdan, George  | 25 | 25 | 428 | 2 | 5 | Se ha implementado la persistencia del token del usuario logeado para la votación de usuarios. Configuración de pipeline de pruebas automáticas en GitHub Actions. Contenerización de la aplicación en Docker para su despliegue. Implementación de despliegue continuo en heroku al hacer cambios en el código. |
 | González Moncalvillo, Pablo  | HH | XX | YY | ZZ | II | Descripción breve |
 | Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Descripción breve |
 | Sampedro Bernal, Marta  | HH | XX | YY | ZZ | II | Descripción breve |
@@ -39,7 +39,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-* Nombre-del-equipo: breve descripción de la integración
+* decide-full-tortuga-1: Se ha proporcionado una api rest para el acceso a los usuarios y ellos han proporcionado una página de administración de los usuarios
 * Nombre-del-equipo: breve descripción de la integración
 * Nombre-del-equipo: breve descripción de la integración
 
