@@ -24,7 +24,7 @@
 | **Miembro del equipo**  | **Horas** | **Commits**  | **LoC** | **Test**  | **Issues** | **Incremento** |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | ------------- | ------------- |
 | Laurentiu Bogdan, George  | 25 | 25 | 428 | 2 | 5 | Se ha implementado la persistencia del token del usuario logeado para la votación de usuarios. Configuración de pipeline de pruebas automáticas en GitHub Actions. Contenerización de la aplicación en Docker para su despliegue. Implementación de despliegue continuo en heroku al hacer cambios en el código. |
-| González Moncalvillo, Pablo  | 75 | 41| 1528 | 6 | 4 | Se ha implementado la funcionalidad de registro mediante usuario y contraseña. Creación de formularios para permitir a los usuarios loguearse y registrarse. Configuración de pipeline de pruebas automaticas.  Tests de backend para nueva funcionalidad y de selenium e2e para las nuevas vistas. |
+| González Moncalvillo, Pablo  | 75 | 41| 704 | 6 | 4 | Se ha implementado la funcionalidad de registro mediante usuario y contraseña. Creación de formularios para permitir a los usuarios loguearse y registrarse. Configuración de pipeline de pruebas automaticas.  Tests de backend para nueva funcionalidad y de selenium e2e para las nuevas vistas. |
 | Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Descripción breve |
 | Sampedro Bernal, Marta  | HH | XX | YY | ZZ | II | Descripción breve |
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
