@@ -1,2 +1,2 @@
 Bienvenid@ al wiki de **decide-full-tortuga-3**! En nuestro proyecto hemos implementado varios incrementos al módulo de autenticación de la plataforma de voto electrónico decide. 
-En el wiki encontrará los documentos pertenecientes al proyecto de la asignatura EGC (Diario del equipo y Documento del proyecto).
+En el wiki encontrará los documentos correspondientes al proyecto de la asignatura EGC (Diario del equipo y Documento del proyecto).
