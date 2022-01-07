@@ -54,6 +54,11 @@
    - Acuerdo 2021-04-03: Para la gestión del código fuente se usará Codacy.
    - Acuerdo 2021-04-04: Para el despliegue se usará tanto Heroku como Docker.
 
+### ACTA 2021-05
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego 
+* Acuerdos tomados:
+   - Acuerdo 2021-05-01: Se añadirá un token de usuario para conseguir la persistencia del usuario en los demás módulos de la aplicación.
+
 ### ACTA 2022-01
 * Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Carlos Jesús Villadiego
 * Acuerdos tomados:
