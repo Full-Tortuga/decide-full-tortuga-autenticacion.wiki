@@ -234,4 +234,15 @@ memberUid: foobar`
 *Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.*
 
 ### Conclusiones y trabajo futuro
-*Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega.*
+Este proyecto nos ha servido para aprender a trabajar en grupos grandes donde dependíamos los unos de los otros: No solo teníamos que coordinarnos con nuestro equipo, sino que teníamos que hacer un esfuerzo por integrarnos con otros por lo que debía haber un compromiso de responsabilidad y confianza por ambas partes además de un sentido de la adaptabilidad a los cambios.
+
+Esto nos ha llevado a adquirir las llamadas habilidades “soft” que son tales como la comunicación, la negociación y resolución de conflictos, el liderazgo, capacidad de trabajar bajo presión y gestión del tiempo, etc. a través de las issues y pull requests entre otros.
+
+Para organizarnos hemos puesto en marcha un modelo de organización democrático, puesto que todos estábamos involucrados y hablábamos las cosas entre nosotros antes de realizar cualquier gran cambio. Estos cambios venían reflejados después en los commits que se hacían en las respectivas ramas.
+
+Finalmente, tras haber vivido dicha experiencia, ¿qué más cambios se podrían aportar para mejorar el presente proyecto?
+
+Antes de comenzar con el desarrollo del mismo, se plantearon distintos incrementos, de los cuales solo se ha hecho una parte por lo que una buena propuesta sería implementar todo lo planteado en un principio que era:
+
+* Registro y autenticación mediante correo electrónico
+* Registro y autenticación mediante protocolos OAuth2 que se integraría con redes sociales
