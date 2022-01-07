@@ -24,7 +24,7 @@
 | **Miembro del equipo**  | **Horas** | **Commits**  | **LoC** | **Test**  | **Issues** | **Incremento** |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | ------------- | ------------- |
 | Laurentiu Bogdan, George  | 25 | 25 | 428 | 2 | 5 | Se ha implementado la persistencia del token del usuario logeado para la votación de usuarios. Configuración de pipeline de pruebas automáticas en GitHub Actions. Contenerización de la aplicación en Docker para su despliegue. Implementación de despliegue continuo en heroku al hacer cambios en el código. |
-| González Moncalvillo, Pablo  | HH | XX | YY | ZZ | II | Descripción breve |
+| González Moncalvillo, Pablo  | 75 | XX | YY | ZZ | II | Descripción breve |
 | Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Descripción breve |
 | Sampedro Bernal, Marta  | HH | XX | YY | ZZ | II | Descripción breve |
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
@@ -43,8 +43,19 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * Nombre-del-equipo: breve descripción de la integración
 * Nombre-del-equipo: breve descripción de la integración
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-*Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:*
+## Resumen ejecutivo
+
+En este módulo decide-full-tortuga-authentication, a partir de ahora decide-auth, se ha realizado el desarrollo de varias funcionalidades que a continuación se describirán brevemente.
+- Formularios: frontend y backend para soportar la autenticación y registro de usuarios.
+- API Users: una API Rest para tratar con los recursos de los usuarios
+- Landing page: una vista sobre información de las nuevas funcionalidades
+- Servicio LDAP: permite registrar usuarios y autenticarse mediante LDAP.
+Asimismo, se ha implementado una integración y despliegue continuos, CI/CD, para nuestro modulo en el que se ejecutan los tests, se instalan los requisitos, se realiza una cobertura de código, se realizan migraciones de Django y se despliega en Heroku. 
+Básicamente, la idea de los incrementos era otorgar nuevas formas de autenticación y creación de usuarios de forma visual para facilitar a las personas que utilicen Decide la creación de sus propios usuarios sin tener que necesitar permisos de Superusers de Django.
+Para realizar un seguimiento y organización del proyecto se ha utilizado la interfaz para la herramienta de control de versiones GitHub de forma en la que se han ido integrando todos los cambios e incrementos realizados por todos los miembros, asignando cada uno de estos cambios en tareas creadas en un tablero de proyecto. Este tablero se ha ido actualizando conforme avanzaba el tiempo y se realizaban cambios o incrementos y las tareas definidas en él debían tener declaradas etiquetas, descripción, asignación, proyecto, y, si procede, el pull request asociado.
+Para la comunicación se han utilizado las herramientas de mensajería instantánea Whatsapp y Discord. Y para el desarrollo de código se han utilizado las herramientas preferidas por cada integrante. Los cambios o incidencias que han surgido durante la implementación se han tratado a través de Issues de GitHub.
+Se ha utilizado una política de gestión de código mediante pull request en las que era necesario al menos 1 revisión por parte de algún compañero para poder integrar el nuevo código en la rama principal. 
+
 
 ### Descripción del sistema (1500 palabras aproximadamente)
 *Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.*
