@@ -1,6 +1,6 @@
 # Nombre del proyecto: decide-full-tortuga-3
 * Grupo 3
-* Curso escolar:2021/2022
+* Curso escolar: 2021/2022
 * Asignatura: Evolución y Gestión de la Configuración
 
 ## Miembros del equipo con el esfuerzo realizado en el proyecto
@@ -8,7 +8,7 @@
 | ------------- | :-------------: |
 | Laurentiu Bogdan, George  | 10 |
 | González Moncalvillo, Pablo  | 10  |
-| Romero Pozo, José Carlos  | [1-10]  |
+| Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | [1-10]  |
 | Domínguez Garoz, Irene Xiang  | [1-10]  |
 | Villadiego García, Carlos Jesús  | [1-10]  |
@@ -22,7 +22,7 @@
 ## Indicadores del proyecto
 *(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)*
 | **Miembro del equipo**  | **Horas** | **Commits**  | **LoC** | **Test**  | **Issues** | **Incremento** |
-| ------------- | :-------------: | :-------------: | :-------------: | :-------------: | ------------- | ------------- |
+| ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | ------------- |
 | Laurentiu Bogdan, George  | 25 | 25 | 428 | 2 | 5 | Se ha implementado la persistencia del token del usuario logeado para la votación de usuarios. Configuración de pipeline de pruebas automáticas en GitHub Actions. Contenerización de la aplicación en Docker para su despliegue. Implementación de despliegue continuo en heroku al hacer cambios en el código. |
 | González Moncalvillo, Pablo  | 75 | 41| 704 | 6 | 4 | Se ha implementado la funcionalidad de registro mediante usuario y contraseña. Creación de formularios para permitir a los usuarios loguearse y registrarse. Configuración de pipeline de pruebas automaticas.  Tests de backend para nueva funcionalidad y de selenium e2e para las nuevas vistas. |
 | Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
