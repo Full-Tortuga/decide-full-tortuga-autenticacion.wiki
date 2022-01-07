@@ -7,7 +7,7 @@
 | **Miembro**  | **Implicación** |
 | ------------- | :-------------: |
 | Laurentiu Bogdan, George  | 10 |
-| González Moncalvillo, Pablo  | [1-10]  |
+| González Moncalvillo, Pablo  | 10  |
 | Romero Pozo, José Carlos  | [1-10]  |
 | Sampedro Bernal, Marta  | [1-10]  |
 | Domínguez Garoz, Irene Xiang  | [1-10]  |
