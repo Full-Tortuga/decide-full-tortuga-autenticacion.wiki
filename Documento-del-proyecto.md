@@ -71,11 +71,13 @@ La primera vista, corresponde con welcome.html, una vista que ha sido desarrolla
 
 La segunda vista, es la vista de inicio de sesión integrada que es accesible desde `http://localhost:8000/authentication/login_form/`. Esta vista ha sido desarrollada utilizando el framework de React. puede acceder a su código desde el siguiente [enlace](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion/tree/master/decide/authentication/templates/authentication_frontend).
 Esta vista contiene los siguientes enlaces:
+Esta vista contiene los siguientes enlaces:
 - Login: Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
 - Would you prefer to log in via LDAP? Click here: Renderiza la pantalla iniciar sesion con LDAP.
--- Login(Vista LDAP): Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
--- Not a member yet? Click here to join(Vista LDAP): Renderiza la vista para registrarse en la base de datos del sistema.
-- Not a member yet? Click here to join 
+  - Login(Vista LDAP): Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
+  - Not a member yet? Click here to join(Vista LDAP): Renderiza la vista para registrarse en la base de datos del sistema.
+- Not a member yet? Click here to join: Renderiza la vista para registrarse en la base de datos del sistema.
+  - Register(Vista Registro): Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
 #### Subsistemas
 #### Cambios del proyecto
 - Registro de usuario en la Base de Datos del Sistema: Ahora un usuario sin permisos en el sistema puede registrarse para poder participar en votaciones. Antes de este incremento un usuario sólo podía ser registrado a través de un administrador. Para registrase es necesario introducir los siguientes datos: Nombre, Apellidos, Correo electrónico, Nombre de usuario, Contraseña y Confirmación de contraseña.
