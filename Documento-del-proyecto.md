@@ -65,9 +65,11 @@ En esta sección se explicará el sistema desarrollado desde un punto de vista f
 #### Diseño del sistema
 #### Diseño de navegabilidad del sistema
 Se han desarrollado dos pantallas o vistas por parte del equipo de trabajo.
-La primera vista, corresponde con welcome.html, una vista que ha sido desarrollada mediante Bootstrap, HTML, CSS y JavaScript. En esta pantalla se puede observar una descripción que indica al usuario un resumen del proyecto y los miembros del equipo de trabajo. Esta vista es accesible desde el endpoint `http://localhost:8000/authentication/bienvenida/`
+La primera vista, corresponde con welcome.html, una vista que ha sido desarrollada mediante Bootstrap, HTML, CSS y JavaScript. En esta pantalla se puede observar una descripción que indica al usuario un resumen del proyecto y los miembros del equipo de trabajo. Esta vista es accesible desde el endpoint `http://localhost:8000/authentication/bienvenida/`. Esta vista también contiene los enlaces:
+- SING UP: Registrarse en la base de datos del sistema.
+- SING IN: Iniciar sesión en el sistema mediante usuario y contraseña. Con opción de autenticarse con los datos del sistemas o mediante el LDAP externo de la organización.
 
-La segunda vista, es la vista de inicio de sesión integrada
+La segunda vista, es la vista de inicio de sesión integrada que es accesible desde `http://localhost:8000/authentication/login_form/`. Esta vista ha sido desarrollada utilizando el framework de React. puede acceder a su código desde el siguiente [enlace](decide/authentication/templates/authentication_frontend/)
 #### Subsistemas
 #### Cambios del proyecto
 - Registro de usuario en la Base de Datos del Sistema: Ahora un usuario sin permisos en el sistema puede registrarse para poder participar en votaciones. Antes de este incremento un usuario sólo podía ser registrado a través de un administrador. Para registrase es necesario introducir los siguientes datos: Nombre, Apellidos, Correo electrónico, Nombre de usuario, Contraseña y Confirmación de contraseña.
