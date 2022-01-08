@@ -28,7 +28,7 @@
 | Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
 | Sampedro Bernal, Marta  | 30 | 13 | 484 | 11 | 3 | Se ha implementado la funcionalidad de una APIRest de usuarios junto con todas sus operaciones CRUD. Además se han realizado los correspondientes tests y se ha hecho uso de React Bootstrap para mejorar la interfaz de usuario del registro de usuarios. |
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
-| Villadiego García, Carlos Jesús  | HH | 13 | 394 | 4 | 5 | Descripción breve |
+| Villadiego García, Carlos Jesús  | HH | 13 | 394 | 4 | 5 | Se ha encargado de la co |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -71,7 +71,6 @@ La primera vista, corresponde con welcome.html, una vista que ha sido desarrolla
 
 La segunda vista, es la vista de inicio de sesión integrada que es accesible desde `http://localhost:8000/authentication/login_form/`. Esta vista ha sido desarrollada utilizando el framework de React. puede acceder a su código desde el siguiente [enlace](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion/tree/master/decide/authentication/templates/authentication_frontend).
 Esta vista contiene los siguientes enlaces:
-Esta vista contiene los siguientes enlaces:
 - Login: Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
 - Would you prefer to log in via LDAP? Click here: Renderiza la pantalla iniciar sesion con LDAP.
   - Login(Vista LDAP): Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
@@ -79,6 +78,7 @@ Esta vista contiene los siguientes enlaces:
 - Not a member yet? Click here to join: Renderiza la vista para registrarse en la base de datos del sistema.
   - Register(Vista Registro): Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
 #### Subsistemas
+No se ha requerido implementar ningún nuevo subsistema para los incrementos que se han realizado en este proyecto.
 #### Cambios del proyecto
 - Registro de usuario en la Base de Datos del Sistema: Ahora un usuario sin permisos en el sistema puede registrarse para poder participar en votaciones. Antes de este incremento un usuario sólo podía ser registrado a través de un administrador. Para registrase es necesario introducir los siguientes datos: Nombre, Apellidos, Correo electrónico, Nombre de usuario, Contraseña y Confirmación de contraseña.
 - Inicio de sesión de usuarios registrados en la Base de Datos del Sistema: Ahora un usuario puede autenticarse en el sistema introduciendo las credenciales de Nombre de usuario y contraseña introducidas en el registro. 
