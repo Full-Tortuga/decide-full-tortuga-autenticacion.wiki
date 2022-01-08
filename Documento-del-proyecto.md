@@ -60,7 +60,14 @@ Se ha utilizado una política de gestión de código mediante pull request en la
 
 
 ### Descripción del sistema (1500 palabras aproximadamente)
-*Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.*
+En esta sección se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+
+#### Diseño del sistema
+#### Diseño de navegabilidad del sistema
+#### Subsistemas
+#### Cambios del proyecto
+
+
 
 ### Visión global del proceso de desarrollo
 En esta sección se va a detallar el proceso de desarrollo seguido y las herramientas que se han utilizado a lo largo de dicho proceso. Se va a dar una introducción a la motivación de la elección del módulo de autenticación, luego se va a detallar las herramientas utilizadas, cuáles son sus ventajas en comparación con otras herramientas. Una vez cubierto esos temas se va a tratar el propio proceso de desarrollo, desde la concepción del cambio en el proyecto hasta su puesta en producción, finalmente se va a poner un ejemplo de un cambio concreto que se podría realizar en este módulo.
