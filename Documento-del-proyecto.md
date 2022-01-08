@@ -237,7 +237,7 @@ Se nos presenta el siguiente cambio:
 
 Actualmente, cuando un usuario se registra en nuestro sistema, este redirecciona al usuario a la página de inicio de sesión para que el mismo se conecte.
 
-Para la propuesta del cambio se debería crear una **issue **con un título y la descripción correspondiente a la modificación.
+Para la propuesta del cambio se debería crear una **issue** con un título y la descripción correspondiente a la modificación.
 
 ¿Cómo se abre una issue?
 
@@ -253,31 +253,31 @@ Una vez abierta la issue, se trataría de cerrarla. Para ello, antes de todo, ab
 
 2. Acto seguido tecleamos `git pull` y de esta forma tendremos actualizado nuestra versión local.
 
-Tras hacer esto, para no ver comprometido el funcionamiento de la rama principal, se creará una **rama **nueva en la que se harán todos los cambios oportunos y los commits que se consideren necesarios.
+Tras hacer esto, para no ver comprometido el funcionamiento de la rama principal, se creará una **rama** nueva en la que se harán todos los cambios oportunos y los commits que se consideren necesarios.
 
 1. Con el comando `git checkout -b task` originaremos una nueva rama llamada “task” y al mismo tiempo estamos moviéndonos a esta.
 
 2. Una vez en la rama, generaremos todos los cambios pertinentes y cuando queramos subirlos a la rama en remoto tendremos que hacer lo siguiente.
 
-> 2.1. Tras hacer los cambios, los comprobamos `git status` esto nos dirá los archivos modificados, nuevos y borrados.
+    2.1. Tras hacer los cambios, los comprobamos `git status` esto nos dirá los archivos modificados, nuevos y borrados.
 
-> 2.2. Podremos añadir archivos al commit con `git add <file>` o descartar los cambios realizados en el directorio de trabajo con `git restore <file>`.
+    2.2. Podremos añadir archivos al commit con `git add <file>` o descartar los cambios realizados en el directorio de trabajo con `git restore <file>`.
 
-> 2.3. Una vez que hayamos añadido todos los archivos que queremos en el commit, escribimos `git commit -m “Mensaje del commit”` y ya solo quedaría hacer `git push` para que la rama en remoto esté actualizada.
+    2.3. Una vez que hayamos añadido todos los archivos que queremos en el commit, escribimos `git commit -m “Mensaje del commit”` y ya solo quedaría hacer `git push` para que la rama en remoto esté actualizada.
 
 3. Cuando se crea terminada la tarea se procederá a mergear la rama master en la creada para resolver posibles conflictos entre ellas antes de hacer la pull request.
 
-> 3.1. La rama master ha podido seguir actualizándose mientras se realizaba la tarea, por lo que tendremos que repetir los pasos ya mencionados (`git checkout master` → `git pull`).
+    3.1. La rama master ha podido seguir actualizándose mientras se realizaba la tarea, por lo que tendremos que repetir los pasos ya mencionados (`git checkout master` → `git pull`).
 
-> 3.2. Una vez actualizada volveremos a nuestra rama (`git checkout task`) y efectuaremos el merge con `git merge master`.
+    3.2. Una vez actualizada volveremos a nuestra rama (`git checkout task`) y efectuaremos el merge con `git merge master`.
 
-> 3.3. Esta última operación puede dar lugar a conflictos como ya se ha dicho, si eso sucede, la operación se abortará y se le dirá que debe resolverlos.
+    3.3. Esta última operación puede dar lugar a conflictos como ya se ha dicho, si eso sucede, la operación se abortará y se le dirá que debe resolverlos.
 
-> > 3.3.1. Si hay conflictos, podemos resolverlos en nuestro entorno de desarrollo como podría ser VS Code. Al abrir el proyecto, nos mostrará los archivos con conflictos y nos dará la opción de conservar los cambios de nuestra rama, los de master o una combinación de ambos.
+        3.3.1. Si hay conflictos, podemos resolverlos en nuestro entorno de desarrollo como podría ser VS Code. Al abrir el proyecto, nos mostrará los archivos con conflictos y nos dará la opción de conservar los cambios de nuestra rama, los de master o una combinación de ambos.
 
-> > 3.3.2. Tras resolver los conflictos se tendrá que hacer de nuevo un commit con los nuevos cambios y un push de la misma forma que se explicó anteriormente.
+        3.3.2. Tras resolver los conflictos se tendrá que hacer de nuevo un commit con los nuevos cambios y un push de la misma forma que se explicó anteriormente.
 
-> 3.4. Si no hubiera conflictos simplemente se haría `git push` tras el merge.
+    3.4. Si no hubiera conflictos simplemente se haría `git push` tras el merge.
 
 Ya tenemos nuestra rama actualizada con los cambios de master, ¿cómo hacemos ahora para que esté en la rama principal y todo el mundo tenga acceso al cambio propuesto?
 
