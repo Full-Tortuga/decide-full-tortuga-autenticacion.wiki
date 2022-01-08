@@ -66,8 +66,11 @@ En esta sección se explicará el sistema desarrollado desde un punto de vista f
 #### Diseño de navegabilidad del sistema
 #### Subsistemas
 #### Cambios del proyecto
-
-
+- Registro de usuario en la Base de Datos del Sistema: Ahora un usuario sin permisos en el sistema puede registrarse para poder participar en votaciones. Antes de este incremento un usuario sólo podía ser registrado a través de un administrador. Para registrase es necesario introducir los siguientes datos: Nombre, Apellidos, Correo electrónico, Nombre de usuario, Contraseña y Confirmación de contraseña.
+- Inicio de sesión de usuarios registrados en la Base de Datos del Sistema: Ahora un usuario puede autenticarse en el sistema introduciendo las credenciales de Nombre de usuario y contraseña introducidas en el registro. 
+- Inicio de sesión de usuarios registrados en un servidor LDAP externo al Sistema: Ahora un usuario puede autenticarse en el sistema introduciendo las credenciales de Nombre de usuario y contraseña registradas en un servidor LDAP externo al sistema y gestionado por la organización. No es posible registrarse en el sistema vía LDAP como usuario sólo es posible iniciar sesión si pertenecemos a la organización.
+- Vista de inicio de sesión integrado: Pantalla realizado utilizando tecnologías como HTML, CSS, JavaScript, Bootstrap y React. Muestra información acerca del inicio de sesión en el sistema y redirige al usuario a la vista de inicio de sesión integrada, donde el usuario podrá elegir el método para autenticarse en el sistema.  
+- API de usuarios del sistema: API REST de usuario que permite realizar operaciones o consultas sobre los usuarios registrados en el sistema. Por ejemplo, devolver un objeto JSON de todos los usuarios registrados en el sistema.
 
 ### Visión global del proceso de desarrollo
 En esta sección se va a detallar el proceso de desarrollo seguido y las herramientas que se han utilizado a lo largo de dicho proceso. Se va a dar una introducción a la motivación de la elección del módulo de autenticación, luego se va a detallar las herramientas utilizadas, cuáles son sus ventajas en comparación con otras herramientas. Una vez cubierto esos temas se va a tratar el propio proceso de desarrollo, desde la concepción del cambio en el proyecto hasta su puesta en producción, finalmente se va a poner un ejemplo de un cambio concreto que se podría realizar en este módulo.
