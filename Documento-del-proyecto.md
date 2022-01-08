@@ -64,6 +64,10 @@ En esta sección se explicará el sistema desarrollado desde un punto de vista f
 
 #### Diseño del sistema
 #### Diseño de navegabilidad del sistema
+Se han desarrollado dos pantallas o vistas por parte del equipo de trabajo.
+La primera vista, corresponde con welcome.html, una vista que ha sido desarrollada mediante Bootstrap, HTML, CSS y JavaScript. En esta pantalla se puede observar una descripción que indica al usuario un resumen del proyecto y los miembros del equipo de trabajo. Esta vista es accesible desde el endpoint `http://localhost:8000/authentication/bienvenida/`
+
+La segunda vista, es la vista de inicio de sesión integrada
 #### Subsistemas
 #### Cambios del proyecto
 - Registro de usuario en la Base de Datos del Sistema: Ahora un usuario sin permisos en el sistema puede registrarse para poder participar en votaciones. Antes de este incremento un usuario sólo podía ser registrado a través de un administrador. Para registrase es necesario introducir los siguientes datos: Nombre, Apellidos, Correo electrónico, Nombre de usuario, Contraseña y Confirmación de contraseña.
