@@ -6,7 +6,7 @@
 ## Miembros del equipo con el esfuerzo realizado en el proyecto
 | **Miembro**  | **Implicación** |
 | ------------- | :-------------: |
-| Laurentiu Bogdan, George  | 10 |
+| Bogdan, George Laurentiu  | 10 |
 | González Moncalvillo, Pablo  | 10  |
 | Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | 10 |
