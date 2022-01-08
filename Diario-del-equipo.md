@@ -1,6 +1,6 @@
 # Nombre del proyecto: decide-full-tortuga-3
 * Grupo 3
-* Curso escolar:2021/2022
+* Curso escolar: 2021/2022
 * Asignatura: Evolución y Gestión de la Configuración
 
 ## Miembros del equipo con el esfuerzo realizado en el proyecto
@@ -68,3 +68,8 @@
 * Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Carlos Jesús Villadiego
 * Acuerdos tomados:
    - Acuerdo 2022-02-01: Se ha llevado a cabo la asignación de tareas para realizar la documentación correspondiente al proyecto.
+
+### ACTA 2022-03
+* Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Carlos Jesús Villadiego
+* Acuerdos tomados:
+   - Acuerdo 2022-03-01: Tras varios intentos de realizar un script para pruebas automáticas con selenium en GitHub Actions, se acordó que estos tests se ejecutarían en local. Para ello, se subirían comentados a master.
