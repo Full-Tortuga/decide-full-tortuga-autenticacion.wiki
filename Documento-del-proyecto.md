@@ -11,7 +11,7 @@
 | Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | 10 |
 | Domínguez Garoz, Irene Xiang  | [1-10]  |
-| Villadiego García, Carlos Jesús  | [1-10]  |
+| Villadiego García, Carlos Jesús  | 10 |
 
 ## Enlaces de interés:
 * Repositorio de código en GitHub:https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion
@@ -28,7 +28,7 @@
 | Romero Pozo, José Carlos  | HH | XX | YY | ZZ | II | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
 | Sampedro Bernal, Marta  | 30 | 13 | 484 | 11 | 3 | Se ha implementado la funcionalidad de una APIRest de usuarios junto con todas sus operaciones CRUD. Además se han realizado los correspondientes tests y se ha hecho uso de React Bootstrap para mejorar la interfaz de usuario del registro de usuarios. |
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
-| Villadiego García, Carlos Jesús  | HH | XX | YY | ZZ | II | Descripción breve |
+| Villadiego García, Carlos Jesús  | HH | 13 | 394 | 4 | 5 | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
