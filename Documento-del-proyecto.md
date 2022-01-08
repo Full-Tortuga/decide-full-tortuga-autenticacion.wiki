@@ -277,7 +277,7 @@ Una vez abierta la issue, se trataría de cerrarla. Para ello, antes de todo, ab
 
 Tras hacer esto, para no ver comprometido el funcionamiento de la rama principal, se creará una **rama** nueva en la que se harán todos los cambios oportunos y los commits que se consideren necesarios.
 
-1. Con el comando `git checkout -b task` originaremos una nueva rama llamada “task” y al mismo tiempo estamos moviéndonos a esta (para enviar nuestra rama local al servidor, deberemos hacer `git push origin task`.
+1. Con el comando `git checkout -b task` originaremos una nueva rama llamada “task” y al mismo tiempo estamos moviéndonos a esta (para enviar nuestra rama local al servidor, deberemos hacer `git push origin task`).
 
 2. Una vez en la rama, generaremos todos los cambios pertinentes y cuando queramos subirlos a la rama en remoto tendremos que hacer lo siguiente.
 
