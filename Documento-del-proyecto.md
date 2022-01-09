@@ -59,10 +59,17 @@ Para la comunicación se han utilizado las herramientas de mensajería instantá
 Se ha utilizado una política de gestión de código mediante pull request en las que era necesario al menos 1 revisión por parte de algún compañero para poder integrar el nuevo código en la rama principal. 
 
 
-### Descripción del sistema (1500 palabras aproximadamente)
+### Descripción del sistema
 En esta sección se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
 #### Diseño del sistema
+El sistema originalmente estaba diseñado para trabajar como un sistema REST API, es decir, es necesario que el cliente envie un token de usuario cuando este desee realizar alguna transacción con el servidor.
+![arquitectura REST API](https://i.imgur.com/M9gufER.png)
+
+- Backends configurados para authentication: Se han configurado dos backends para el inicio de sesión en el settings.py.
+  -django_auth_ldap.backend.LDAPBackend: Permite la autenticación de un usuario en el sistema desde un servidor LDAP externo. Este método no exporta el token de usuario al session por lo que habrá que hacerlo manualmente en el view para inicio de sesión con LDAP.
+  -base.backends.AuthBackend: Permite la autenticación de un usuario en el sistema. Este método está diseñado para que exporte el token a la sesión del usuario.
+
 #### Diseño de navegabilidad del sistema
 Se han desarrollado dos pantallas o vistas por parte del equipo de trabajo.
 La primera vista, corresponde con welcome.html, una vista que ha sido desarrollada mediante Bootstrap, HTML, CSS y JavaScript. En esta pantalla se puede observar una descripción que indica al usuario un resumen del proyecto y los miembros del equipo de trabajo. Esta vista es accesible desde el endpoint `http://localhost:8000/authentication/bienvenida/`. Esta vista también contiene los enlaces:
@@ -79,6 +86,15 @@ Esta vista contiene los siguientes enlaces:
   - Register(Vista Registro): Tras introducir las credenciales y pulsar en este botón el usuario es redirigido a la página de bienvenida si el login ha sido exitoso o es devuelto al formulario en otro caso.
 #### Subsistemas
 No se ha requerido implementar ningún nuevo subsistema para los incrementos que se han realizado en este proyecto.
+![subsistemas decide](https://i.imgur.com/pydcELl.png)
+Decide es un sistema formado por 8 Subsistemas. Como módulo de autenticación nos hemos tenido que integrar con Cabina y Censo.
+
+-Censo: La integración con este módulo no ha supuesto ningún tipo de problema. Este módulo se encarga de asignar usuarios a votaciones. El censo sólo puede ser definido por administradores del sistema y se origina crendo un nuevo objeto de tipo Census desde el panel. En el objeto Census hay que definir una votación activa (Voting, Este módulo es independiente a Authentication) y un User.
+
+Como Authentication no hemos tenido problemas para registrar nuevos usuarios en la aplicación mediante los incrementos definidos (LDAP, Registro mediante aplicación Web y REST API) y asignar estos nuevos usuarios a votaciones.
+
+-Cabina: La integrción con este módulo ha supuesto algunos problemas a la hora de exportar el token de usuario a session de la aplicación. Debido a que decide originalmente estaba diseñado para trabajar como un sistema REST API la cabina solicita el token de usuario para verificar si el usuario se encuentra en el censo de la votación a la que quiere acceder. 
+Dado que en el incremento se han definido varios medios de autenticación en la configuración, no en todos se exporta el token de usuario a la sesión.
 #### Cambios del proyecto
 - Registro de usuario en la Base de Datos del Sistema: Ahora un usuario sin permisos en el sistema puede registrarse para poder participar en votaciones. Antes de este incremento un usuario sólo podía ser registrado a través de un administrador. Para registrase es necesario introducir los siguientes datos: Nombre, Apellidos, Correo electrónico, Nombre de usuario, Contraseña y Confirmación de contraseña.
 - Inicio de sesión de usuarios registrados en la Base de Datos del Sistema: Ahora un usuario puede autenticarse en el sistema introduciendo las credenciales de Nombre de usuario y contraseña introducidas en el registro. 
