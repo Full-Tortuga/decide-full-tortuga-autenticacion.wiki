@@ -11,7 +11,7 @@
 | Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | 10  |
 | Domínguez Garoz, Irene Xiang  | [1-10]  |
-| Villadiego García, Carlos Jesús  | [1-10]  |
+| Villadiego García, Carlos Jesús  | 10 |
 
 ## Enlaces de interés:
 * Repositorio de código en GitHub: https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion.git
