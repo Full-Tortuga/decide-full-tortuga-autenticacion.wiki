@@ -67,8 +67,8 @@ El sistema originalmente estaba diseñado para trabajar como un sistema REST API
 ![arquitectura REST API](https://i.imgur.com/M9gufER.png)
 
 - Backends configurados para authentication: Se han configurado dos backends para el inicio de sesión en el settings.py.
-  -django_auth_ldap.backend.LDAPBackend: Permite la autenticación de un usuario en el sistema desde un servidor LDAP externo. Este método no exporta el token de usuario al session por lo que habrá que hacerlo manualmente en el view para inicio de sesión con LDAP.
-  -base.backends.AuthBackend: Permite la autenticación de un usuario en el sistema. Este método está diseñado para que exporte el token a la sesión del usuario.
+  - django_auth_ldap.backend.LDAPBackend: Permite la autenticación de un usuario en el sistema desde un servidor LDAP externo. Este método no exporta el token de usuario al session por lo que habrá que hacerlo manualmente en el view para inicio de sesión con LDAP.
+  - base.backends.AuthBackend: Permite la autenticación de un usuario en el sistema. Este método está diseñado para que exporte el token a la sesión del usuario.
 
 #### Diseño de navegabilidad del sistema
 Se han desarrollado dos pantallas o vistas por parte del equipo de trabajo.
