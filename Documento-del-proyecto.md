@@ -28,7 +28,7 @@
 | Romero Pozo, José Carlos  | 40 | 13 | 500 aprox | 4 | 7 | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
 | Sampedro Bernal, Marta  | 36 | 11 | 481 | 11 | 3 | Se ha implementado la funcionalidad de una APIRest de usuarios junto con todas sus operaciones CRUD. Además se han realizado los correspondientes tests y se ha hecho uso de React Bootstrap para mejorar la interfaz de usuario del registro de usuarios. |
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
-| Villadiego García, Carlos Jesús  | HH | 13 | 394 | 4 | 5 | Se ha encargado de la co |
+| Villadiego García, Carlos Jesús  | 50 | 13 | 400 | 4 | 5 | Se ha encargado de hacer el contenedor de docker que contiene el servicio LDAP para integración continua. Se ha encargado de configurar el backend de LDAP en la plantilla de local_setting.py además del README.md, testing y lógica de todo lo relacionado con LDAP |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
