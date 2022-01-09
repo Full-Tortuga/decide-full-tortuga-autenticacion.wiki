@@ -53,9 +53,13 @@ En este módulo decide-full-tortuga-authentication, a partir de ahora decide-aut
 - Servicio LDAP: permite registrar usuarios y autenticarse mediante LDAP.
 
 Asimismo, se ha implementado una integración y despliegue continuos, CI/CD, para nuestro modulo en el que se ejecutan los tests, se instalan los requisitos, se realiza una cobertura de código, se realizan migraciones de Django y se despliega en Heroku. 
+
 Básicamente, la idea de los incrementos era otorgar nuevas formas de autenticación y creación de usuarios de forma visual para facilitar a las personas que utilicen Decide la creación de sus propios usuarios sin tener que necesitar permisos de Superusers de Django.
+
 Para realizar un seguimiento y organización del proyecto se ha utilizado la interfaz para la herramienta de control de versiones GitHub de forma en la que se han ido integrando todos los cambios e incrementos realizados por todos los miembros, asignando cada uno de estos cambios en tareas creadas en un tablero de proyecto. Este tablero se ha ido actualizando conforme avanzaba el tiempo y se realizaban cambios o incrementos y las tareas definidas en él debían tener declaradas etiquetas, descripción, asignación, proyecto, y, si procede, el pull request asociado.
+
 Para la comunicación se han utilizado las herramientas de mensajería instantánea Whatsapp y Discord. Y para el desarrollo de código se han utilizado las herramientas preferidas por cada integrante. Los cambios o incidencias que han surgido durante la implementación se han tratado a través de Issues de GitHub.
+
 Se ha utilizado una política de gestión de código mediante pull request en las que era necesario al menos 1 revisión por parte de algún compañero para poder integrar el nuevo código en la rama principal. 
 
 
