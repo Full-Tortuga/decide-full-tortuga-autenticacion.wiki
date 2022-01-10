@@ -34,8 +34,8 @@
 
 ## Integración con otros equipos
 * decide-full-tortuga-1: Se ha proporcionado una api rest para el acceso a los usuarios y ellos han proporcionado una página de administración de los usuarios.
-* decide-full-tortuga-2: 
-* decide-full-tortuga-4: 
+* decide-full-tortuga-2: Se ha proporcionado la autenticación de los usuarios para visualizar el resultado de los votos.
+* decide-full-tortuga-4: Hemos migrado los datos de usuarios a la base de datos mongo.
 
 ## Resumen ejecutivo
 
