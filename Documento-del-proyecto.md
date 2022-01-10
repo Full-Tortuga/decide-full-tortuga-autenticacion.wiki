@@ -10,7 +10,6 @@
 | González Moncalvillo, Pablo  | 10  |
 | Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | 10 |
-| Domínguez Garoz, Irene Xiang  | 1 |
 | Villadiego García, Carlos Jesús  | 10 |
 
 ## Enlaces de interés:
@@ -26,7 +25,6 @@
 | González Moncalvillo, Pablo  | 75 | 41| 704 | 6 | 4 | Se ha implementado la funcionalidad de registro mediante usuario y contraseña. Creación de formularios para permitir a los usuarios loguearse y registrarse. Configuración de pipeline de pruebas automaticas.  Tests de backend para nueva funcionalidad y de selenium e2e para las nuevas vistas. |
 | Romero Pozo, José Carlos  | 48 | 13 | 500 aprox | 4 | 7 | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
 | Sampedro Bernal, Marta  | 36 | 11 | 481 | 11 | 4 | Se ha implementado la funcionalidad de una APIRest de usuarios junto con todas sus operaciones CRUD. Además se han realizado los correspondientes tests y se ha hecho uso de React Bootstrap para mejorar la interfaz de usuario del registro de usuarios. |
-| Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
 | Villadiego García, Carlos Jesús  | 50 | 13 | 400 | 4 | 5 | Se ha encargado de hacer el contenedor de docker que contiene el servicio LDAP para integración continua. Se ha encargado de configurar el backend de LDAP en la plantilla de local_setting.py además del README.md, testing y lógica de todo lo relacionado con LDAP |
 
 * Enlace a evidencias de horas empleadas: https://hdvirtual.us.es/discovirt/index.php/s/KqySgnypoB2Pz4b
