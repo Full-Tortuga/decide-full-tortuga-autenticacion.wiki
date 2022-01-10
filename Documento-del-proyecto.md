@@ -10,17 +10,16 @@
 | González Moncalvillo, Pablo  | 10  |
 | Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | 10 |
-| Domínguez Garoz, Irene Xiang  | [1-10]  |
+| Domínguez Garoz, Irene Xiang  | 1 |
 | Villadiego García, Carlos Jesús  | 10 |
 
 ## Enlaces de interés:
-* Repositorio de código en GitHub:https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion
+* Repositorio de código en GitHub: https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion
 * Sistema desplegado en Heroku: https://full-tortuga-3.herokuapp.com/
-* Cualquier otro enlace de interés:
 
 # Apartados del documento
 ## Indicadores del proyecto
-*(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)*
+
 | **Miembro del equipo**  | **Horas** | **Commits**  | **LoC** | **Test**  | **Issues** | **Incremento** |
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | ------------- |
 | Laurentiu Bogdan, George  | 50 | 25 | 428 | 2 | 5 | Se ha implementado la persistencia del token del usuario logeado para la votación de usuarios. Configuración de pipeline de pruebas automáticas en GitHub Actions. Contenerización de la aplicación en Docker para su despliegue. Implementación de despliegue continuo en heroku al hacer cambios en el código. |
@@ -30,18 +29,15 @@
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
 | Villadiego García, Carlos Jesús  | 50 | 13 | 400 | 4 | 5 | Se ha encargado de hacer el contenedor de docker que contiene el servicio LDAP para integración continua. Se ha encargado de configurar el backend de LDAP en la plantilla de local_setting.py además del README.md, testing y lógica de todo lo relacionado con LDAP |
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
-* Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-* LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-* Test: solo contar los test realizados por el equipo nuevos
-* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-* Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+* Enlace a evidencias de horas empleadas: https://hdvirtual.us.es/discovirt/index.php/s/KqySgnypoB2Pz4b
+* Enlace a evidencias de commits: https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion/graphs/commit-activity
+* Enlace a evidencias de líneas de código: https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion/graphs/contributors
+* Enlace a evidencias de issues: https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion/issues?q=is%3Aissue+is%3Aclosed
 
 ## Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-* decide-full-tortuga-1: Se ha proporcionado una api rest para el acceso a los usuarios y ellos han proporcionado una página de administración de los usuarios
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
+* decide-full-tortuga-1: Se ha proporcionado una api rest para el acceso a los usuarios y ellos han proporcionado una página de administración de los usuarios.
+* decide-full-tortuga-2: 
+* decide-full-tortuga-3: 
 
 ## Resumen ejecutivo
 
@@ -156,10 +152,10 @@ Una vez aprobada la pull request se procederá a hacer merge, pueden suceder dos
 Cuando se hayan resuelto los conflictos y la pull request esté aprobada se pasará la tarea a Done en el tablero y se hará merge de la pull request.
 Una vez mergeado el código se ejecutará el Action de despliegue, que desplegará el código actualizado a producción.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 Para llevar a cabo este proyecto se ha utilizado, en general, el mismo entorno de desarrollo por todos los miembros del equipo salvo con algunas diferencias. En primer lugar se ha usado un Sistema Operativo Linux, ya sea Ubuntu en la versión 20.04 LTS o Fedora en la versión workstation 35, instalado bien en un disco duro externo o bien en una partición del disco de la máquina. Por otro lado, se ha utilizado VS Code (como se ha mencionado anteriormente) en su versión 1.60 o superior para implementar software. En cuanto al despliegue es importante tener instalado una distro de Linux y cumplir una serie de requisitos para que funcione el sistema al completo.
 
-> Los pasos a seguir para poder instalar el sistema son:
+> Los pasos a seguir para poder instalar el sistema en local son:
 1. En primer lugar se deberán instalar las dependencias necesarias para ejecutar el proyecto sin problemas. Esto se hará con el comando:
 
 `sudo apt-get install build-essential python3-dev python2.7-dev libldap2-dev libsasl2-dev tox lcov valgrind chromium-browser chromium-chromedriver`
@@ -175,6 +171,8 @@ Instalaremos el paquete integrado para Python wheel para que las distintas herra
 `pip install wheel`
 
 Para desactivar este entorno virtual: `deactivate`
+
+Además, será necesario instalar las dependencias correspondientes al panel de control desarrollado con React. Para ello, primero se deberán tener instaladas las siguientes librerías de js con sus correspondientes versiones: Node=14.15.0, npm=7.8.0.
 
 2. Cabe destacar que se ha usado la base de datos MongoDB en el proyecto. Por lo tanto, será necesaria la instalación de esta base de datos siguiendo las instrucciones de la [documentación oficial](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) para el SO Ubuntu.
 
@@ -194,12 +192,18 @@ Hay que modificar los ficheros de configuración local_settings.py y settings.py
 `docker run  -p 389:389 \
             -d carvilgar1us/decideldap`
 
-Esta nueva imagen ya contiene un usuario por defecto con credenciales **username = foobar & password = test**.
+Esta imagen ya contiene un usuario por defecto con credenciales **username = foobar & password = test**.
 * Para verificar que el contenedor está corriendo correctamente el servicio slapd, pruebe el siguiente comando en su máquina HOST.
 
 `docker exec -it <CONTAINER_ID> slapcat`
 
 Tras esta instrucción, deberá ver las domain component de decide.org y el miembro foobar ya instanciado.
+
+6. Se deberán seguir los siguientes pasos para configurar el nuevo panel de administradión:
+
+* `cd /decide/administration/frontend`
+* `npm install && npm run build`
+* `cd /decide && python manage.py collectstatic`
 
 > Para poder desplegar el sistema en local (opción utilizada durante el desarrollo), tenemos que seguir todos los pasos anteriores y, además, los siguientes pasos:
 
@@ -210,6 +214,9 @@ Tras esta instrucción, deberá ver las domain component de decide.org y el miem
 `python ./mange.py migrate`
 
 `python ./manage.py runserver`
+
+Si queremos ejecutar los tests (Nota: los tests de selenium se tienen que descomentar para que puedan ser ejecutados):
+`python ./manage.py test -v 2`
 
 2. Accedemos a la URL que hemos configurado en local_setting y settings y podremos acceder al sistema.
 
