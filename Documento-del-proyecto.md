@@ -24,7 +24,7 @@
 | ------------- | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | ------------- |
 | Laurentiu Bogdan, George  | 50 | 25 | 428 | 2 | 5 | Se ha implementado la persistencia del token del usuario logeado para la votación de usuarios. Configuración de pipeline de pruebas automáticas en GitHub Actions. Contenerización de la aplicación en Docker para su despliegue. Implementación de despliegue continuo en heroku al hacer cambios en el código. |
 | González Moncalvillo, Pablo  | 75 | 41| 704 | 6 | 4 | Se ha implementado la funcionalidad de registro mediante usuario y contraseña. Creación de formularios para permitir a los usuarios loguearse y registrarse. Configuración de pipeline de pruebas automaticas.  Tests de backend para nueva funcionalidad y de selenium e2e para las nuevas vistas. |
-| Romero Pozo, José Carlos  | 40 | 13 | 500 aprox | 4 | 7 | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
+| Romero Pozo, José Carlos  | 48 | 13 | 500 aprox | 4 | 7 | Se ha implementado una página de inicio con bootstrap para el módulo de autenticación. En esta los usuarios podrán registrarse o iniciar sesión con los diferentes métodos implementados por el equipo. Se ha realizado tests con selenium para esta página de bienvenida. |
 | Sampedro Bernal, Marta  | 36 | 11 | 481 | 11 | 4 | Se ha implementado la funcionalidad de una APIRest de usuarios junto con todas sus operaciones CRUD. Además se han realizado los correspondientes tests y se ha hecho uso de React Bootstrap para mejorar la interfaz de usuario del registro de usuarios. |
 | Domínguez Garoz, Irene Xiang  | HH | XX | YY | ZZ | II | Descripción breve |
 | Villadiego García, Carlos Jesús  | 50 | 13 | 400 | 4 | 5 | Se ha encargado de hacer el contenedor de docker que contiene el servicio LDAP para integración continua. Se ha encargado de configurar el backend de LDAP en la plantilla de local_setting.py además del README.md, testing y lógica de todo lo relacionado con LDAP |
@@ -176,6 +176,10 @@ Además, será necesario instalar las dependencias correspondientes al panel de 
 
 2. Cabe destacar que se ha usado la base de datos MongoDB en el proyecto. Por lo tanto, será necesaria la instalación de esta base de datos siguiendo las instrucciones de la [documentación oficial](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/) para el SO Ubuntu.
 
+La próxima vez que se inicie la base de datos, como ya estará instalada, tenemos que ejecutar la siguiente instrucción:
+
+`sudo systemctl start mongod`
+
 3. Clonar el repositorio remoto en nuestra máquina local con
 
 `git clone https://github.com/Full-Tortuga/decide-full-tortuga.git`
@@ -198,6 +202,10 @@ Esta imagen ya contiene un usuario por defecto con credenciales **username = foo
 `docker exec -it <CONTAINER_ID> slapcat`
 
 Tras esta instrucción, deberá ver las domain component de decide.org y el miembro foobar ya instanciado.
+
+La próxima vez que iniciemos la imagen, ejecutamos:
+
+´docker container start ID_CONTENEDOR´
 
 6. Se deberán seguir los siguientes pasos para configurar el nuevo panel de administradión:
 
