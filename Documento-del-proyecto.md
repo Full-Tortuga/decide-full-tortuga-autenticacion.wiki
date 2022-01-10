@@ -184,6 +184,8 @@ La próxima vez que se inicie la base de datos, como ya estará instalada, tenem
 
 Hay que modificar los ficheros de configuración local_settings.py y settings.py para el correcto funcionamiento del proyecto. Hay un ejemplo de local_settings.py llamado local_settings.example.py.
 
+`cp local_settings.example.py local_settings.py`
+
 4. Una vez hecho esto, y corriendo la base de datos, es necesario instalar las dependencias del proyecto que están en el fichero requirements.txt.
 
 `pip install -r requirements.txt`
