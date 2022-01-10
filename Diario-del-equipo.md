@@ -10,13 +10,12 @@
 | González Moncalvillo, Pablo  | 10  |
 | Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | 10  |
-| Domínguez Garoz, Irene Xiang  | [1-10]  |
+| Domínguez Garoz, Irene Xiang  | 1 |
 | Villadiego García, Carlos Jesús  | 10 |
 
 ## Enlaces de interés:
 * Repositorio de código en GitHub: https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion.git
 * Sistema desplegado en Heroku: https://full-tortuga-3.herokuapp.com/
-* Cualquier otro enlace de interés:
 
 # Resumen del total de reuniones empleadas en el equipo
 * Total de reuniones: 11
