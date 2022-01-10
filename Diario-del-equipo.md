@@ -19,14 +19,13 @@
 * Cualquier otro enlace de interés:
 
 # Resumen del total de reuniones empleadas en el equipo
-* Total de reuniones: 8
+* Total de reuniones: 11
 * Total de reuniones presenciales: 3
 * Total de reuniones virtuales: 8
 * Total de tiempo empleado en reuniones presenciales: 2.5 horas
 * Total de tiempo empleado en reuniones virtuales: 7.5 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-*(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)*
 
 ### ACTA 2021-01
 * Asistentes: George Laurentiu, Pablo González, José Carlos Romero, Marta Sampedro, Irene Xiang, Carlos Jesús Villadiego 
