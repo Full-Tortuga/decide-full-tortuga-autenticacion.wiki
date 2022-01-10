@@ -190,75 +190,16 @@ Hay que modificar los ficheros de configuración local_settings.py y settings.py
 
 5. Para configurar e iniciar el cliente LDAP debemos seguir los siguientes pasos:
 * Iniciar el servidor LDAP desde docker:
+
 `docker run  -p 389:389 \
             -d carvilgar1us/decideldap`
-* Para verificar que el contenedor está corriendo correctamente el servicio sldap:
 
-`ldapsearch -x -b "dc=decide, dc=org" -H ldap://:389`
+Esta nueva imagen ya contiene un usuario por defecto con credenciales **username = foobar & password = test**.
+* Para verificar que el contenedor está corriendo correctamente el servicio slapd, pruebe el siguiente comando en su máquina HOST.
 
-* El siguiente paso es añadir objetos a la organización:
+`docker exec -it <CONTAINER_ID> slapcat`
 
-`sudo su -`
-
-`vim basedn.ldif`
-
-* Copiar lo siguiente en el fichero que se ha creado anteriormente:
-
-`dn: ou=people,dc=decide,dc=org
-objectClass: organizationalUnit
-ou: people
-
-dn: ou=groups,dc=decide,dc=org
-objectClass: organizationalUnit
-ou: groups`
-
-* Ejecutar el siguiente comando:
-
-`ldapadd -x -D cn=admin,dc=decide,dc=org -W -f basedn.ldif`
-
-* Se debe obtener la siguiente respuesta:
-
-`adding new entry "ou=people,dc=decide,dc=org"`
-`adding new entry "ou=groups,dc=decide,dc=org"`
-
-* Para añadir usuarios genere una contraseña mediante el comando y cópiela en el portapapeles, la necesitará para el siguiente paso:
-
-`slappasswd`
-
-* y cree un fichero con la siguiente información y recuerde copiar la contraseña que generó en el paso anterior en userPassword:
-
-`vim ldapusers.ldif`
-
-* Información a copiar en el fichero creado:
-
-`dn: uid=foobar,ou=people,dc=decide,dc=org
-objectClass: inetOrgPerson
-objectClass: posixAccount
-objectClass: shadowAccount
-cn: foo
-sn: bar
-mail: foobar@gmail.com
-userPassword: {SSHA}Zn4/E5f+Ork7WZF/alrpMuHHGufC3x0k
-loginShell: /bin/bash
-uidNumber: 2000
-gidNumber: 2000
-homeDirectory: /home/foobar
-
-
-dn: cn=foobar,ou=groups,dc=decide,dc=org
-objectClass: posixGroup
-cn: foobar
-gidNumber: 2000
-memberUid: foobar`
-
-* Ejecutar la siguiente instrucción:
-
-`ldapadd -x -D cn=admin,dc=decide,dc=org -W -f ldapusers.ldif`
-
-* Si se obtiene la siguiente salida, se han realizado correctamente todos los pasos:
-
-`adding new entry "uid=foobar,ou=people,dc=decide,dc=org"`
-`adding new entry "cn=foobar,ou=groups,dc=decide,dc=org"`
+Tras esta instrucción, deberá ver las domain component de decide.org y el miembro foobar ya instanciado.
 
 > Para poder desplegar el sistema en local (opción utilizada durante el desarrollo), tenemos que seguir todos los pasos anteriores y, además, los siguientes pasos:
 
@@ -271,8 +212,6 @@ memberUid: foobar`
 `python ./manage.py runserver`
 
 2. Accedemos a la URL que hemos configurado en local_setting y settings y podremos acceder al sistema.
-
-> También podemos desplegar el sistema mediante una imagen Docker. (Completar)
 
 ### Ejercicio de propuesta de cambio
 Se nos presenta el siguiente cambio:
