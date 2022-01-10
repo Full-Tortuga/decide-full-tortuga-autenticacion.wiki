@@ -10,7 +10,6 @@
 | González Moncalvillo, Pablo  | 10  |
 | Romero Pozo, José Carlos  | 10  |
 | Sampedro Bernal, Marta  | 10  |
-| Domínguez Garoz, Irene Xiang  | 1 |
 | Villadiego García, Carlos Jesús  | 10 |
 
 ## Enlaces de interés:
